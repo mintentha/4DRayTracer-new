@@ -1,0 +1,9 @@
+# Visual Studio
+.vs/
+
+# CMake build output
+out/
+build/
+
+# Local configuration
+CMakeUserPresets.json
